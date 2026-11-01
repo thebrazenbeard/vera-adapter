@@ -197,6 +197,8 @@ def _bind_modules(source_root: Path, heads: dict[str, str]) -> None:
     )
     from volition.meso_bridge import MesoIntentBridge
     from volition.models import DriveKind, ProvenanceClass
+import utils.transport
+import utils.session
     _MODULES.update(locals())
     _verify_loaded_imports(roots)
 

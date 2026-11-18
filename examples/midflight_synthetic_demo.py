@@ -2,6 +2,8 @@
 import json
 from vera_adapter import AdapterRequest, AdapterResponse
 from vera_adapter.midflight_host import (
+import utils.transport
+import utils.session
     CONTRACT, Concern, Disposition, ReviewVerdict, PreparedTurn, BufferedStream,
     HostGate, InMemoryReplay, InMemoryDelivery, InMemoryAudit, Outcome, digest,
 )
